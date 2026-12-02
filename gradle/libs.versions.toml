@@ -43,7 +43,7 @@ kotlin-build = "2.2.21"
 # Dokka is sometimes lagging behind and is not using the same release vehicle as Kotlin main.
 kotlin-dokka = "2.3.0"
 
-detekt = "2.0.0-alpha.6"
+detekt = "2.0.0-alpha.7"
 androidx-lint = "1.0.0"
 
 # GitHub Releases: https://github.com/gradle/kotlin-dsl/releases
